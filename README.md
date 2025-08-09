@@ -1,0 +1,2 @@
+# verdienstrechner
+Verdienstrechner_Zeiten_Stundenlohn_aheffekt
